@@ -7,6 +7,7 @@
 [![Project Page](https://img.shields.io/badge/Project-Page-2473b8)](https://2kxx.github.io/ProxyGenBench/)
 [![Paper](https://img.shields.io/badge/Paper-PDF-d94d66)](https://2kxx.github.io/ProxyGenBench/assets/ProxyGenBench.pdf)
 [![Leaderboard](https://img.shields.io/badge/Leaderboard-Results-13765c)](https://2kxx.github.io/ProxyGenBench/#results)
+[![Evaluation](https://img.shields.io/badge/Evaluation-Code-267f65)](EVALUATION.md)
 
 </div>
 
@@ -81,8 +82,39 @@ input conditions, not audio generated in the output video.
 
 ## 🚀 Release
 
-- ❌ **Evaluation code:** Will be released after review.
-- ❌ **Dataset:** Will be released after review.
+- ✅ **Evaluation code:** Available in this repository. See the [evaluation guide](EVALUATION.md).
+- ⏳ **Dataset:** Public input package prepared for [Hugging Face](https://huggingface.co/datasets/2kxx/ProxyGenBench); upload pending.
+
+## 🛠️ Evaluate Your Model
+
+**Generate videos with your own model first, then score them with our evaluator.**
+The dataset provides prompts, structural proxies, ordered image/audio references,
+and requested video settings. No video-generation implementation is required
+from this repository.
+
+1. Download the inputs and validate the dataset.
+2. Generate each video with your own model, saving it as `<case_id>.mp4`.
+3. Configure a separate multimodal evaluation judge and run the fixed checklist.
+
+```bash
+pip install -e .
+export PROXYGENBENCH_BASE_URL="https://your-judge.example/v1"
+export PROXYGENBENCH_MODEL="your-multimodal-judge"
+export PROXYGENBENCH_API_KEY="your-own-key"
+
+python -m proxygenbench evaluate-batch \
+  --predictions predictions \
+  --assets-root dataset \
+  --out runs/my-model
+```
+
+Requires Python 3.10+ and `ffmpeg`/`ffprobe`. Results include per-check evidence,
+P/C/B/Strict/Joint scores, and evaluation coverage. See [EVALUATION.md](EVALUATION.md)
+for download commands, input fields, single-video evaluation, and result formats.
+
+The public input package contains **50 scenes and 300 configurations**; Studio
+3D inputs are not included. The paper's full-benchmark counts and leaderboard
+above remain unchanged.
 
 ## 📚 Citation
 
