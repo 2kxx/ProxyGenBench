@@ -131,11 +131,3 @@ Strict = Q × critical_exact_pass_rate²
 The critical exact-pass rate counts critical checks attaining score 1.
 Joint requires all critical checks to pass their configured thresholds.
 
-Missing inputs, unsupported audio, invalid judge answers, and API failures are
-reported explicitly. Per-case scores may cover only the scored checks: always
-inspect `coverage` and `evaluation_complete`. The batch `planned_average`
-uses all public configurations as its denominator; missing or incomplete
-evaluations contribute zero. Its completion counts are reported alongside it.
-Batch exit code 1 means the run is incomplete, not that the video model scored
-poorly.
-
