@@ -8,6 +8,7 @@
 [![Paper](https://img.shields.io/badge/Paper-PDF-d94d66)](https://2kxx.github.io/ProxyGenBench/assets/ProxyGenBench.pdf)
 [![Leaderboard](https://img.shields.io/badge/Leaderboard-Results-13765c)](https://2kxx.github.io/ProxyGenBench/#results)
 [![Evaluation](https://img.shields.io/badge/Evaluation-Code-267f65)](EVALUATION.md)
+[![Dataset](https://img.shields.io/badge/🤗_Hugging_Face-Dataset-e8b339)](https://huggingface.co/datasets/2kxx/ProxyGenBench)
 
 </div>
 
@@ -83,7 +84,7 @@ input conditions, not audio generated in the output video.
 ## 🚀 Release
 
 - ✅ **Evaluation code:** Available in this repository. See the [evaluation guide](EVALUATION.md).
-- ⏳ **Dataset:** Public input package prepared for [Hugging Face](https://huggingface.co/datasets/2kxx/ProxyGenBench); upload pending.
+- ✅ **Dataset:** Available on [Hugging Face](https://huggingface.co/datasets/2kxx/ProxyGenBench), with generation inputs and fixed checklists.
 
 ## 🛠️ Evaluate Your Model
 
