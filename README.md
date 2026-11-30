@@ -87,15 +87,10 @@ input conditions, not audio generated in the output video.
 ## 📚 Citation
 
 ```bibtex
-@misc{tang2026proxygenbench,
+@article{tang2026proxygenbench,
   title={ProxyGenBench: Benchmarking Proxy-Guided Video Generation},
-  author={Tang, Zhenchen and Lu, Haolin and Yang, Songlin and
-          Zhao, Xiaotong and Zhang, Ran and Peng, Bo and Li, Shuai and
-          Fan, Haotian and Zhong, Haobin and Zhang, Yanni and
-          Li, Songlian and Zhang, Ning and Gao, Xun and Zhao, Alan and
-          Dong, Jing},
-  year={2026},
-  note={Preprint},
-  url={https://2kxx.github.io/ProxyGenBench/}
+  author={Tang, Zhenchen and Lu, Haolin and Yang, Songlin and Zhao, Xiaotong and Zhang, Ran and Peng, Bo and Li, Shuai and Fan, Haotian and Zhong, Haobin and Zhang, Yanni and others},
+  journal={arXiv preprint arXiv:2611.34457},
+  year={2026}
 }
 ```
