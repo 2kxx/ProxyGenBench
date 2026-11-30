@@ -139,6 +139,3 @@ evaluations contribute zero. Its completion counts are reported alongside it.
 Batch exit code 1 means the run is incomplete, not that the video model scored
 poorly.
 
-The public subset is not the full paper benchmark. Do not compare its aggregate
-directly with the paper leaderboard. Record the dataset revision, judge
-model/provider, evidence budgets, and coverage when reporting new results.
